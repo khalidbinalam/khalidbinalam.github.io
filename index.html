@@ -13,7 +13,19 @@
   <meta property="og:url" content="https://khalidbinalam.com" />
   <meta property="og:site_name" content="Khalid Bin Alam Portfolio" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="bn_BD" />
+  <meta property="og:image" content="https://khalidbinalam.com/og-image.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
+  <meta property="og:image:alt" content="Khalid Bin Alam — Electronic music producer from Bangladesh" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://khalidbinalam.com/og-image.png" />
+
+  <!-- Language variants: English + Bengali for Bangladesh -->
+  <link rel="alternate" hreflang="en" href="https://khalidbinalam.com/" />
+  <link rel="alternate" hreflang="bn" href="https://khalidbinalam.com/bn/" />
+  <link rel="alternate" hreflang="x-default" href="https://khalidbinalam.com/" />
+  <link rel="alternate" type="application/rss+xml" title="Khalid Bin Alam — Releases & Updates" href="https://khalidbinalam.com/rss.xml" />
   <meta name="twitter:title" content="Khalid Bin Alam | Electronic Music Producer & Engineer" />
   <meta name="twitter:description" content="Independent electronic music producer, audio engineer, and curator with ambient, experimental, and club-ready music plus PlayLSD curation services." />
   <meta name="twitter:creator" content="@khalidbinalam" />
@@ -69,6 +81,12 @@
       "@type": "Country",
       "name": "Bangladesh"
     },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "BD",
+      "addressLocality": "Dhaka"
+    },
+    "email": "mailto:hello@khalidbinalam.com",
     "genre": [
       "Electronic Music",
       "Ambient",
@@ -90,7 +108,70 @@
       "@type": "Person",
       "name": "Khalid Bin Alam"
     },
-    "inLanguage": "en-US"
+    "inLanguage": ["en-US", "bn-BD"]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who is Khalid Bin Alam?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Khalid Bin Alam (অপূর্ব / Apurba) is an independent electronic music producer, audio engineer, and curator from Bangladesh, working across ambient, experimental, downtempo, and melodic house music."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What artist projects does Khalid Bin Alam run?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three artist identities: Apurba (অপূর্ব) for experimental electronic and ambient, Zalvix for melodic progressive house, and Luminous Lullabies for cinematic ambient and focus music."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Khalid Bin Alam offer mixing and mastering services in Bangladesh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Mixing and mastering is offered to independent artists and labels worldwide, with streaming-optimized and club-ready loudness targets, stem mastering, and pre-release quality control."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is PlayLSD?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PlayLSD is Khalid Bin Alam's independent curation ecosystem for electronic music discovery: playlist programming, artist A&R, demo submission, and release support for independent artists."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "Khalid Bin Alam",
+    "alternateName": ["অপূর্ব", "Apurba", "Zalvix", "Luminous Lullabies"],
+    "genre": ["Electronic", "Ambient", "Experimental", "Downtempo", "Progressive House"],
+    "url": "https://khalidbinalam.com",
+    "image": "https://khalidbinalam.com/og-image.png",
+    "foundingLocation": {
+      "@type": "Place",
+      "name": "Dhaka, Bangladesh"
+    },
+    "sameAs": [
+      "https://open.spotify.com/artist/2zKWBmG0FeVZ36llQlfjEA",
+      "https://soundcloud.com/khalidbinalam",
+      "https://www.youtube.com/@euphonic404",
+      "https://www.facebook.com/zalv1x/"
+    ]
   }
   </script>
 
@@ -110,11 +191,13 @@
 
       <div class="nav-links" id="navLinks">
         <a href="#about">About</a>
-        <a href="#aliases">Projects</a>
-        <a href="#engineering">Audio Services</a>
-        <a href="#playlsd">Curation</a>
-        <a href="#vision">Vision</a>
+        <a href="/apurba/">Apurba</a>
+        <a href="/zalvix/">Zalvix</a>
+        <a href="/luminous-lullabies/">Luminous Lullabies</a>
+        <a href="/mixing-mastering/">Audio Services</a>
+        <a href="/playlsd/">Curation</a>
         <a href="#network">Resources</a>
+        <a href="/bn/" lang="bn" hreflang="bn">বাংলা</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
@@ -285,6 +368,9 @@
                 <span class="vibe-tag">Ambient</span>
                 <span class="vibe-tag">Narrative</span>
               </div>
+              <div class="card-links" style="margin-top: 20px;">
+                <a href="/apurba/" class="btn btn-accent btn-sm">Explore Apurba</a>
+              </div>
             </article>
           </div>
           <div class="col-4">
@@ -297,6 +383,9 @@
                 <span class="vibe-tag">Progressive</span>
                 <span class="vibe-tag">Melodic</span>
               </div>
+              <div class="card-links" style="margin-top: 20px;">
+                <a href="/zalvix/" class="btn btn-accent btn-sm">Explore Zalvix</a>
+              </div>
             </article>
           </div>
           <div class="col-4">
@@ -308,6 +397,9 @@
                 <span class="vibe-tag">Ambient</span>
                 <span class="vibe-tag">Cinematic</span>
                 <span class="vibe-tag">Meditative</span>
+              </div>
+              <div class="card-links" style="margin-top: 20px;">
+                <a href="/luminous-lullabies/" class="btn btn-accent btn-sm">Explore Luminous Lullabies</a>
               </div>
             </article>
           </div>
@@ -330,7 +422,8 @@
               <h3>Audio Engineering</h3>
               <p>Mixing & mastering specializing in translation-focused production. Streaming optimization, club-ready loudness, and metadata strategy. Serving independent artists and labels.</p>
               <div style="margin-top: 20px;">
-                <a href="https://www.linkedin.com/in/khalid-bin-alam/" class="btn btn-accent btn-sm">View Work</a>
+                <a href="/mixing-mastering/" class="btn btn-accent btn-sm">View Services</a>
+                <a href="https://www.linkedin.com/in/khalid-bin-alam/" class="btn btn-ghost btn-sm">LinkedIn</a>
               </div>
             </article>
           </div>
@@ -352,6 +445,7 @@
           <div style="margin-top: 28px;">
             <div class="panel">
               <h4 class="section-label">Deliverables</h4>
+              <a href="/mixing-mastering/" style="font-size: 0.9rem; color: var(--accent);">Full service details &rarr;</a>
               <ul class="info-list">
                 <li>Mixing (stereo + stems) with revision control</li>
                 <li>Mastering for streaming and club-ready loudness targets</li>
@@ -396,7 +490,8 @@
                 This perspective helps labels and collaborators because it reduces guesswork—music, packaging, and discovery are built together.
               </p>
               <div style="margin-top: 18px;">
-                <a href="https://linktr.ee/khalidbinalam" class="btn btn-accent">Submit Demo</a>
+                <a href="/playlsd/" class="btn btn-accent">About PlayLSD</a>
+                <a href="https://linktr.ee/khalidbinalam" class="btn" style="margin-left: 10px;">Submit Demo</a>
               </div>
             </div>
           </div>
@@ -574,15 +669,40 @@
         </div>
       </div>
     </section>
-    <!-- HIDDEN BACKLINKS SECTION -->
-    <div class="backlink-section">
-        <span>https://open.spotify.com/artist/2zKWBmG0FeVZ36llQlfjEA</span>
-        <span>https://linktr.ee/youmeiyou</span>
-        <span>https://www.linkedin.com/in/khalid-bin-alam/</span>
-        <span>https://www.facebook.com/zalv1x/</span>
-        <span>https://www.facebook.com/iraveyou/</span>
-        <span>https://linktr.ee/khalidbinalam</span>
-    </div>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="grid-12">
+          <div class="col-6">
+            <div class="panel">
+              <h4 style="font-family: var(--font-display); margin-bottom: 10px;">Who is Khalid Bin Alam?</h4>
+              <p style="color: var(--text-muted); font-size: 0.95rem;">Khalid Bin Alam, also known as অপূর্ব (Apurba), is an independent electronic music producer, audio engineer, and curator from Bangladesh, working across ambient, experimental, downtempo, and melodic house music.</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="panel">
+              <h4 style="font-family: var(--font-display); margin-bottom: 10px;">What artist projects does he run?</h4>
+              <p style="color: var(--text-muted); font-size: 0.95rem;">Three identities: <a href="/apurba/">Apurba (অপূর্ব)</a> for experimental electronic and ambient, <a href="/zalvix/">Zalvix</a> for melodic progressive house, and <a href="/luminous-lullabies/">Luminous Lullabies</a> for cinematic ambient and focus music.</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="panel">
+              <h4 style="font-family: var(--font-display); margin-bottom: 10px;">Do you offer mixing and mastering?</h4>
+              <p style="color: var(--text-muted); font-size: 0.95rem;">Yes — for independent artists and labels worldwide. See the <a href="/mixing-mastering/">mixing and mastering service page</a> for deliverables, loudness targets, and turnaround.</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="panel">
+              <h4 style="font-family: var(--font-display); margin-bottom: 10px;">What is PlayLSD?</h4>
+              <p style="color: var(--text-muted); font-size: 0.95rem;">PlayLSD is an independent curation ecosystem for electronic music discovery. Learn more on the <a href="/playlsd/">PlayLSD page</a> and submit your demo through the links there.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer style="padding: 60px 0; text-align: center; border-top: 1px solid var(--border);">
