@@ -13,28 +13,37 @@
 - Professional music artist/producer brand with multiple sub-projects
 - Bilingual: English (primary) and Bengali (for local Bangladesh audience)
 - Service-oriented tone on mixing/mastering page (deliverables, process, FAQ)
+- Underground rave-culture aesthetic — DIY flyer energy, not corporate
 
 ## Visual design & UX direction
 
-- Multi-page architecture (7 pages in production build)
-- Navigation links to each artist project page + Bengali page
-- Language toggle between English and Bengali
-- Social share images for Facebook/WhatsApp
-- Rich structured data: FAQ, music group schema, Dhaka location, email
-- hreflang tags pointing to Bengali version
+- Full design wipe completed; underground culture theme replaces previous dark-green corporate style
+- Colors: near-black background, acid yellow primary accent, safety orange highlights
+- Typography: Archivo Black (heavy all-caps display), Space Mono (monospace labels/buttons — photocopied-flyer feel)
+- Sharp corners (no rounded cards), dashed section dividers, hard offset drop shadows on card hover (layered-sticker effect)
+- Film-grain texture overlay across site; genre tags slightly tilted (hand-placed sticker look)
+- Scrolling marquee ticker at top of English and Bengali homepages (club-listing-board vibe)
+- UI friendliness: solid yellow primary buttons, yellow underline on nav hover, active-page state in navigation, visible keyboard focus outlines, yellow text selection
+- Content, SEO structure, hreflang, structured data, and Bengali page unchanged — only visual identity replaced
+- Multi-page architecture (7 pages) retained
 
 ## Decisions, constraints & rationale
 
-- Removed hidden backlinks section — identified as Google spam risk
+- Previous visual theme fully replaced (not iterated) per user request
+- Underground palette chosen for cultural fit with electronic/club music audience
+- Mono + heavy display type pairing reinforces DIY rave-flyer aesthetic
+- Sharp corners and hard shadows chosen over soft/rounded to match photocopied-flyer language
+- Ticker added to homepages only to avoid repetition on project/service pages
+- Accessibility retained: focus outlines, active nav states, sufficient contrast
+- Removed hidden backlinks section — identified as Google spam risk (prior decision, still applies)
 - Separate page per artist project so each builds its own search authority
-- Bengali homepage created to rank for local Bangladesh searches (e.g. বাংলাদেশ ইলেকট্রনিক মিউজিক, অপূর্ব)
-- Sitemap lists real page URLs only (no fake section-anchor URLs); dates kept current
-- All pages cross-link to Bengali version for Google to serve locally
+- Sitemap lists real page URLs only; dates kept current
 - Production build verified: all 7 pages, share image, stylesheet compile successfully
 
 ## Open questions & assumptions
 
+- Intensity of theme may need tuning (grain amount, accent color, headline size) — user may request adjustments
 - Sitemap submission to Google Search Console pending (post-publish action)
 - Google Business Profile not yet created — needed for "near me" and local Bangladesh searches
 - Backlinks from Bangladeshi music blogs/event pages/directories still needed
-- Assumption: build framework is DEFAULT_TO_DEV; build config updated to include all pages in production
+- Assumption: build framework is DEFAULT_TO_DEV; build config includes all pages in production
