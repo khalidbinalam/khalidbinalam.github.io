@@ -36,7 +36,139 @@ body {
   overflow-x: hidden;
 }
 
-/* film grain over everything */
+/* THEME PALETTES */
+[data-theme="toxin"] {
+  --accent: #39ff14;
+  --accent-dim: rgba(57, 255, 20, 0.14);
+  --hot: #ff4d00;
+}
+
+[data-theme="blood"] {
+  --accent: #ff2a2a;
+  --accent-dim: rgba(255, 42, 42, 0.14);
+  --hot: #ffb300;
+}
+
+[data-theme="cyan"] {
+  --accent: #00e5ff;
+  --accent-dim: rgba(0, 229, 255, 0.14);
+  --hot: #ff2a6d;
+}
+
+[data-theme="pink"] {
+  --accent: #ff2e88;
+  --accent-dim: rgba(255, 46, 136, 0.14);
+  --hot: #ffe600;
+}
+
+[data-theme="steel"] {
+  --accent: #f2f0e9;
+  --accent-dim: rgba(242, 240, 233, 0.12);
+  --hot: #ff4d00;
+}
+
+/* THEME PICKER */
+.theme-picker {
+  position: fixed;
+  bottom: 22px;
+  left: 22px;
+  z-index: 1500;
+  font-family: var(--font-mono);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.theme-toggle .swatch-dot {
+  width: 14px;
+  height: 14px;
+  background: var(--accent);
+  display: inline-block;
+}
+
+.theme-panel {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  min-width: 220px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 14px;
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.theme-panel.open {
+  display: flex;
+}
+
+.theme-panel h4 {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.theme-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-align: left;
+  transition: var(--transition);
+}
+
+.theme-option:hover {
+  border-color: var(--border);
+}
+
+.theme-option[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.theme-option .swatch {
+  display: flex;
+  gap: 4px;
+}
+
+.theme-option .swatch i {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+}
+
+/* FILM GRAIN */
 body::after {
   content: '';
   position: fixed;

@@ -17,31 +17,35 @@
 
 ## Visual design & UX direction
 
-- Full design wipe completed; underground culture theme replaces previous dark-green corporate style
-- Colors: near-black background, acid yellow primary accent, safety orange highlights
-- Typography: Archivo Black (heavy all-caps display), Space Mono (monospace labels/buttons — photocopied-flyer feel)
-- Sharp corners (no rounded cards), dashed section dividers, hard offset drop shadows on card hover (layered-sticker effect)
-- Film-grain texture overlay across site; genre tags slightly tilted (hand-placed sticker look)
-- Scrolling marquee ticker at top of English and Bengali homepages (club-listing-board vibe)
-- UI friendliness: solid yellow primary buttons, yellow underline on nav hover, active-page state in navigation, visible keyboard focus outlines, yellow text selection
-- Content, SEO structure, hreflang, structured data, and Bengali page unchanged — only visual identity replaced
-- Multi-page architecture (7 pages) retained
+- Underground culture theme: near-black background, sharp corners, dashed dividers, hard offset drop shadows on card hover (layered-sticker effect)
+- Film-grain texture overlay; genre tags slightly tilted (hand-placed sticker look)
+- Scrolling marquee ticker at top of English and Bengali homepages only
+- Typography: Archivo Black (heavy all-caps display), Space Mono (monospace labels/buttons)
+- UI: solid primary-color buttons, underline on nav hover, active-page nav state, visible focus outlines, colored text selection
+- **Live color-theme picker** added: Theme button fixed bottom-left on every page; cycles through six palettes via CSS custom properties; choice persisted in localStorage across visits and applied site-wide instantly (buttons, tags, ticker, highlights, shadows)
+- Available palettes:
+  - Acid Yellow (current default): yellow + orange
+  - Acid Toxin: rave green + orange
+  - Riot Red: red + amber
+  - Ice Cyan: electric cyan + hot pink
+  - Warehouse Pink: pink + yellow
+  - Concrete Steel: monochrome white/grey + orange
 
 ## Decisions, constraints & rationale
 
-- Previous visual theme fully replaced (not iterated) per user request
 - Underground palette chosen for cultural fit with electronic/club music audience
 - Mono + heavy display type pairing reinforces DIY rave-flyer aesthetic
 - Sharp corners and hard shadows chosen over soft/rounded to match photocopied-flyer language
+- Theme picker implemented so user can self-select palette without code changes; all themes are underground-derived variants
 - Ticker added to homepages only to avoid repetition on project/service pages
-- Accessibility retained: focus outlines, active nav states, sufficient contrast
-- Removed hidden backlinks section — identified as Google spam risk (prior decision, still applies)
+- Removed hidden backlinks section — Google spam risk (still applies)
 - Separate page per artist project so each builds its own search authority
 - Sitemap lists real page URLs only; dates kept current
 - Production build verified: all 7 pages, share image, stylesheet compile successfully
 
 ## Open questions & assumptions
 
+- User has not yet chosen permanent default palette — current default remains Acid Yellow until user decides
 - Intensity of theme may need tuning (grain amount, accent color, headline size) — user may request adjustments
 - Sitemap submission to Google Search Console pending (post-publish action)
 - Google Business Profile not yet created — needed for "near me" and local Bangladesh searches

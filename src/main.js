@@ -1,5 +1,93 @@
 import './styles.css';
 
+const THEMES = [
+  { id: 'toxin', label: 'Acid Toxin', c1: '#39ff14', c2: '#ff4d00' },
+  { id: 'acid', label: 'Acid Yellow', c1: '#d4ff00', c2: '#ff4d00' },
+  { id: 'blood', label: 'Riot Red', c1: '#ff2a2a', c2: '#ffb300' },
+  { id: 'cyan', label: 'Ice Cyan', c1: '#00e5ff', c2: '#ff2a6d' },
+  { id: 'pink', label: 'Warehouse Pink', c1: '#ff2e88', c2: '#ffe600' },
+  { id: 'steel', label: 'Concrete Steel', c1: '#f2f0e9', c2: '#ff4d00' }
+];
+
+const THEME_STORAGE_KEY = 'kba-theme';
+
+const applyTheme = (id) => {
+  if (id === 'acid') {
+    delete document.documentElement.dataset.theme;
+  } else {
+    document.documentElement.dataset.theme = id;
+  }
+};
+
+const initThemePicker = () => {
+  if (document.querySelector('.theme-picker')) return;
+
+  const saved = localStorage.getItem(THEME_STORAGE_KEY);
+  if (saved) applyTheme(saved);
+
+  const wrap = document.createElement('div');
+  wrap.className = 'theme-picker';
+
+  const current = THEMES.find((t) => t.id === saved) || THEMES[1];
+
+  wrap.innerHTML = `
+    <button class="theme-toggle" type="button" aria-expanded="false">
+      <span class="swatch-dot"></span> Theme
+    </button>
+    <div class="theme-panel">
+      <h4>Choose color theme</h4>
+      ${THEMES.map((t) => `
+        <button class="theme-option" type="button" data-theme-id="${t.id}" aria-pressed="${t.id === current.id ? 'true' : 'false'}">
+          <span class="swatch"><i style="background:${t.c1}"></i><i style="background:${t.c2}"></i></span>
+          ${t.label}
+        </button>
+      `).join('')}
+    </div>
+  `;
+
+  document.body.appendChild(wrap);
+
+  const toggle = wrap.querySelector('.theme-toggle');
+  const panel = wrap.querySelector('.theme-panel');
+  const options = wrap.querySelectorAll('.theme-option');
+
+  toggle.addEventListener('click', () => {
+    const isOpen = panel.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!wrap.contains(event.target)) {
+      panel.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      panel.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  options.forEach((option) => {
+    option.addEventListener('click', () => {
+      const id = option.dataset.themeId;
+      applyTheme(id);
+      localStorage.setItem(THEME_STORAGE_KEY, id);
+      options.forEach((o) => o.setAttribute('aria-pressed', String(o === option)));
+      panel.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+};
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initThemePicker);
+} else {
+  initThemePicker();
+}
+
 const yearEl = document.getElementById('year');
 if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
