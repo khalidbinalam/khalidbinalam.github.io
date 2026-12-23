@@ -23,28 +23,28 @@
 - Scrolling marquee ticker at top of English and Bengali homepages only
 - Typography: Archivo Black (heavy all-caps display), Space Mono (monospace labels/buttons)
 - UI: solid primary-color buttons, underline on nav hover, active-page nav state, visible focus outlines, colored text selection
-- **Live color-theme picker**: Theme button fixed bottom-left on every page; cycles six palettes via CSS custom properties; persisted in localStorage, applied site-wide instantly (buttons, tags, ticker, highlights, shadows)
-- Palettes: Acid Yellow (default; yellow + orange), Acid Toxin (rave green + orange), Riot Red (red + amber), Ice Cyan (cyan + hot pink), Warehouse Pink (pink + yellow), Concrete Steel (monochrome white/grey + orange)
+- Live color-theme picker: Theme button fixed bottom-left on every page; cycles six palettes via CSS custom properties; persisted in localStorage, applied site-wide instantly
+- Palettes: Acid Yellow (default), Acid Toxin, Riot Red, Ice Cyan, Warehouse Pink, Concrete Steel
 
 ## Decisions, constraints & rationale
 
 - Underground palette chosen for cultural fit; mono + heavy display type and sharp corners/hard shadows match photocopied-flyer language
-- Theme picker lets user self-select palette without code changes; all themes are underground-derived variants
+- Theme picker lets user self-select palette without code changes
 - Ticker on homepages only to avoid repetition on project/service pages
 - Removed hidden backlinks section — Google spam risk
 - Separate page per artist project so each builds its own search authority
 - Sitemap lists real page URLs only; dates kept current
 - Production build verified: all 7 pages, share image, stylesheet compile successfully
-- **Full link audit completed (user-requested)**: all internal page links, same-page anchors, and the Typeform embed verified working
-- Fixed during audit: removed dead RSS link (`/rss.xml` never existed) from homepage; flagged "Press Kit (EPK)" Resources link pointing to `#` as a false link
-- External links verified working: Spotify artist page, PlayLSD playlist user, SoundCloud set (Qbic Pulse), Zalvix Facebook page
-- External links unverifiable by automation (user must confirm manually): Linktree profiles (`linktr.ee/youmeiyou` for Apurba, `linktr.ee/khalidbinalam` for PlayLSD — Linktree blocks bots), LinkedIn
-- Known dead external link pending user decision: YouTube `@unofficialremix001` returns 404 (brand exists per LinkedIn showcase, but channel URL is wrong or deleted); options are fix or remove from homepage Featured Music Links
+- Link audit completed, then deep content-verified by opening each destination:
+  - All internal page links, same-page anchors, Typeform embed working
+  - Confirmed correct: both Linktree profiles (/youmeiyou → "অপূর্ব Official"; /khalidbinalam → "Khalid Bin Alam Official"), LinkedIn profile, Spotify artist page (Luminous Lullabies), PlayLSD Spotify playlist user, SoundCloud Qbic Pulse set, Zalvix Facebook, Euphonic YouTube
+  - Fixed: homepage search/structured data pointed at nonexistent `soundcloud.com/khalidbinalam`; corrected to real Zalvix SoundCloud profile
+  - Known dead external link pending user decision: YouTube `@unofficialremix001` returns 404 — fix or remove from homepage Featured Music Links
 
 ## Open questions & assumptions
 
-- Awaiting user decisions: fix vs. remove the dead YouTube "Unofficial Remix" link; confirm Linktree profiles and LinkedIn load correctly
-- Decision needed on the false "Press Kit (EPK)" Resources link (currently points to `#`) — needs a real EPK destination or removal
+- Awaiting user decision: fix vs. remove the dead YouTube "Unofficial Remix" link (404 confirmed)
+- Decision needed on false "Press Kit (EPK)" Resources link (points to `#`) — options: point to contact section, build real EPK page, or remove
 - User has not chosen a permanent default palette — Acid Yellow remains default
 - Theme intensity may need tuning (grain amount, accent color, headline size)
 - Sitemap submission to Google Search Console pending (post-publish action)
