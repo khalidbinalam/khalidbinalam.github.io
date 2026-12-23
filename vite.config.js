@@ -15,6 +15,7 @@ export default defineConfig({
         'luminous-lullabies': resolve(__dirname, 'luminous-lullabies/index.html'),
         'mixing-mastering': resolve(__dirname, 'mixing-mastering/index.html'),
         playlsd: resolve(__dirname, 'playlsd/index.html'),
+        'press-kit': resolve(__dirname, 'press-kit/index.html'),
         bn: resolve(__dirname, 'bn/index.html')
       }
     }
