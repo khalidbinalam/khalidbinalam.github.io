@@ -7,7 +7,7 @@
 - Offers mixing & mastering services targeting "mixing mastering Bangladesh" and "audio engineer Dhaka"
 - Audience: Bangladeshi electronic music listeners, club/DJ audiences, sync-licensing clients, artists seeking audio services
 - Local SEO targeting via Bengali-language homepage at `/bn/`
-- Contact handled via Typeform embed on homepage
+- Contact handled via Typeform embed on homepage; press kit now exposes a direct public email for media contacts
 
 ## Brand personality & voice
 
@@ -25,6 +25,7 @@
 - UI: solid primary-color buttons, underline on nav hover, active-page nav state, visible focus outlines, colored text selection
 - Live color-theme picker: Theme button fixed bottom-left on every page; cycles six palettes via CSS custom properties; persisted in localStorage, applied site-wide instantly
 - Palettes: Acid Yellow (default), Acid Toxin, Riot Red, Ice Cyan, Warehouse Pink, Concrete Steel
+- Press kit Media Contact uses a clickable email button (mailto, opens visitor's email app) alongside a LinkedIn button
 
 ## Decisions, constraints & rationale
 
@@ -34,6 +35,7 @@
 - Removed hidden backlinks section — Google spam risk
 - Separate page per artist project so each builds its own search authority
 - Sitemap lists real page URLs only; dates kept current
+- A public media-contact email is deliberately displayed in the press kit as clickable mailto — intended for journalists/media, distinct from the Typeform general contact flow
 - Production build verified: all 7 pages, share image, stylesheet compile successfully
 - Link audit completed, then deep content-verified by opening each destination:
   - All internal page links, same-page anchors, Typeform embed working
@@ -44,7 +46,7 @@
 ## Open questions & assumptions
 
 - Awaiting user decision: fix vs. remove the dead YouTube "Unofficial Remix" link (404 confirmed)
-- Decision needed on false "Press Kit (EPK)" Resources link (points to `#`) — options: point to contact section, build real EPK page, or remove
+- The press kit's former placeholder "Press Kit (EPK)" Resources link issue appears resolved — press kit content now includes a Media Contact section; confirm the Resources link points to the real page
 - User has not chosen a permanent default palette — Acid Yellow remains default
 - Theme intensity may need tuning (grain amount, accent color, headline size)
 - Sitemap submission to Google Search Console pending (post-publish action)
