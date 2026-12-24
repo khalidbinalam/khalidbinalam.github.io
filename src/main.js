@@ -115,6 +115,42 @@ const toggleMenu = () => {
   menuToggle.setAttribute('aria-expanded', String(isActive));
 };
 
+const shuffleLinks = (container) => {
+  const links = Array.from(container.querySelectorAll('[data-music-link]'));
+
+  for (let index = links.length - 1; index > 0; index -= 1) {
+    const randomIndex = Math.floor(Math.random() * (index + 1));
+    [links[index], links[randomIndex]] = [links[randomIndex], links[index]];
+  }
+
+  links.forEach((link) => container.appendChild(link));
+};
+
+const initMusicShuffle = () => {
+  const lists = Array.from(document.querySelectorAll('.music-links-list[data-category]'));
+  if (lists.length === 0) return;
+
+  lists.forEach((list) => shuffleLinks(list));
+
+  document.querySelectorAll('[data-shuffle-category]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const category = button.dataset.shuffleCategory;
+      const matchingLists = lists.filter((list) => list.dataset.category === category || category === 'all');
+      matchingLists.forEach((list) => shuffleLinks(list));
+
+      const status = document.getElementById('shuffle-status');
+      if (status) {
+        status.textContent = 'Discovery shuffled';
+        window.setTimeout(() => {
+          status.textContent = 'Featured links · shuffled on load';
+        }, 1800);
+      }
+    });
+  });
+};
+
+initMusicShuffle();
+
 if (menuToggle && navLinks && body) {
   menuToggle.addEventListener('click', (event) => {
     event.stopPropagation();

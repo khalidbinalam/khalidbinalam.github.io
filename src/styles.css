@@ -524,6 +524,17 @@ section {
   border-color: var(--accent);
 }
 
+.link-placeholder {
+  color: var(--text-muted);
+  border-style: dashed;
+  cursor: not-allowed;
+}
+
+.link-placeholder span {
+  color: var(--hot);
+  font-size: 0.7rem;
+}
+
 /* BUTTONS */
 .btn {
   display: inline-flex;

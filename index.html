@@ -576,12 +576,17 @@
             <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">
               Direct links from the current Linktree collection, including artist profiles, SoundCloud, Spotify, and YouTube destinations.
             </p>
-            <div class="card-links" style="flex-direction: column; align-items: stretch; gap: 12px;">
-              <a href="https://linktr.ee/youmeiyou" class="hub-btn">Apurba (New Alias) <span>&rarr;</span></a>
-              <a href="https://on.soundcloud.com/78uvQTKokQPiQ8LBA" class="hub-btn">Pre-mixed set by Zalvix | Qbic Pulse <span>&rarr;</span></a>
-              <a href="https://www.youtube.com/@euphonic404" class="hub-btn">Euphonic | YouTube <span>&rarr;</span></a>
-              <a href="https://open.spotify.com/user/31yr74ep4pmmjd54bjrgsyqef33a?si=aa755e1e18184a32" class="hub-btn">PlayLSD | Spotify <span>&rarr;</span></a>
-              <a href="https://www.youtube.com/@unofficialremix001" class="hub-btn">Unofficial Remix | YouTube <span>&rarr;</span></a>
+            <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 18px;">
+              <button id="shuffle-music" class="btn btn-accent btn-sm" type="button" data-shuffle-category="featured">Shuffle discovery</button>
+              <span id="shuffle-status" style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.72rem;">Featured links · shuffled on load</span>
+            </div>
+            <div id="music-links-list" class="card-links music-links-list" data-category="featured" style="flex-direction: column; align-items: stretch; gap: 12px;">
+              <a href="https://linktr.ee/youmeiyou" class="hub-btn" data-music-link data-link-category="artist">Apurba (New Alias) <span>&rarr;</span></a>
+              <a href="https://on.soundcloud.com/78uvQTKokQPiQ8LBA" class="hub-btn" data-music-link data-link-category="set">Pre-mixed set by Zalvix | Qbic Pulse <span>&rarr;</span></a>
+              <a href="https://www.youtube.com/@euphonic404" class="hub-btn" data-music-link data-link-category="artist">Euphonic | YouTube <span>&rarr;</span></a>
+              <a href="https://open.spotify.com/user/31yr74ep4pmmjd54bjrgsyqef33a?si=aa755e1e18184a32" class="hub-btn" data-music-link data-link-category="playlist">PlayLSD | Spotify <span>&rarr;</span></a>
+              <!-- WARNING: @unofficialremix001 returned 404 during the link audit; keep it unlinked until the owner confirms a replacement. -->
+              <span class="hub-btn link-placeholder" aria-label="Unofficial Remix YouTube destination pending owner confirmation">Unofficial Remix | YouTube <span>URL pending</span></span>
             </div>
           </article>
         </div>
